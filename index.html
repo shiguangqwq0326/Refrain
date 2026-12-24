@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1d29">
+  <title>Refrain · 铃兰遗迹　序章与第一章</title>
+  <link rel="icon" href="assets/bell.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/rain-hills.png" as="image">
+  <link rel="preload" href="assets/sun-vale.png" as="image">
+  <link rel="preload" href="assets/canopy.png" as="image">
+  <link rel="preload" href="assets/rooted-tree.png" as="image">
+  <link rel="stylesheet" href="src/game.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="view" width="1440" height="810" tabindex="0" aria-label="Refrain 铃兰遗迹。A、D 或方向键移动，空格跳，按住右键或 Shift 聆听，E 拾取或放下，Esc 暂停。"></canvas>
+    <div id="ending" hidden role="group" aria-label="第一章 · 完">
+      <button id="stay">原地停留</button><b aria-hidden="true">✧</b><button id="playAgain">重新启程</button>
+    </div>
+    <div id="touch" hidden>
+      <div class="left"><button data-control="left" aria-label="左移">‹</button><button data-control="right" aria-label="右移">›</button></div>
+      <div class="right"><button data-control="listen" aria-label="聆听">◎</button><button data-control="interact" aria-label="拾取或放下">✦</button><button data-control="jump" aria-label="跳跃">↑</button></div>
+      <button data-control="menu" aria-label="暂停">Ⅱ</button>
+    </div>
+    <aside id="pause" hidden aria-label="暂停" aria-modal="true" role="dialog">
+      <div class="menu">
+        <div class="brand">Refrain</div>
+        <div class="divider"><i></i></div>
+        <button id="resume">继续旅程</button>
+        <button id="sound">声音开</button>
+        <button id="full">全屏</button>
+        <button id="return">回到安全位置</button>
+        <button id="restart">从序章开始</button>
+        <div class="guide">
+          <span>A / D　移动</span><span>Space　跳跃</span>
+          <span>按住右键或 Shift　聆听</span><span>E　拾取 / 放下</span>
+          <span>R　回到安全位置</span>
+        </div>
+      </div>
+    </aside>
+    <div id="notice" role="status"></div>
+    <noscript>请在支持 JavaScript 的浏览器中打开《Refrain》。</noscript>
+  </main>
+  <script src="src/world.js"></script>
+  <script src="src/rooms.js"></script>
+  <script src="src/mechanisms.js"></script>
+  <script src="src/field.js"></script>
+  <script src="src/game.js"></script>
+  <script src="src/score.js"></script>
+  <script src="src/stone.js"></script>
+  <script src="src/vista.js"></script>
+  <script src="src/ruins.js"></script>
+  <script src="src/chapter-art.js"></script>
+  <script src="src/sprites.js"></script>
+  <script src="src/pressure.js"></script>
+  <script src="src/labels.js"></script>
+  <script src="src/renderer.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
